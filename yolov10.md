@@ -116,8 +116,6 @@ $ia = new class extends \Onnx\Task\Vision {
         foreach ($predictions as $prediction) {
             [$xmin, $ymin, $xmax, $ymax, $score, $id] = $prediction;
 
-            //            echo '<pre>'.print_r($predictions, true).'</pre>'; die();
-
             if ($score < 0.5) continue;
 
             // Convertit en coordonnées d'image originales
